@@ -1,0 +1,7 @@
+# Documento interno de pendências — não publicar
+PENDENCIAS.md
+
+# Sistema
+Thumbs.db
+.DS_Store
+node_modules/

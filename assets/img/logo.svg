@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Instituto MCT Social">
+  <defs>
+    <path id="arc-top" d="M24,100 A76,76 0 0,1 176,100" fill="none"/>
+    <path id="arc-bottom" d="M176,100 A76,76 0 0,0 24,100" fill="none"/>
+  </defs>
+
+  <circle cx="100" cy="100" r="99" fill="#FFFFFF"/>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#0B0B0C" stroke-width="1.8"/>
+
+  <g fill="#0B0B0C" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" letter-spacing="3.1" text-anchor="middle">
+    <text><textPath href="#arc-top" startOffset="50%">INSTITUTO MCT</textPath></text>
+    <text><textPath href="#arc-bottom" startOffset="50%">INSTITUTO MCT</textPath></text>
+  </g>
+
+  <path d="M100 147 C100 147 56 119 56 88 C56 71 69 60 83 60 C91 60 97 65 100 71 C103 65 109 60 117 60 C131 60 144 71 144 88 C144 119 100 147 100 147 Z" fill="#C8102E"/>
+
+  <g fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity=".92">
+    <path d="M84 85c6 1 11 4 14 9"/>
+    <path d="M80 94c8 1 14 5 18 11"/>
+    <path d="M78 104c7 1 12 4 16 9"/>
+    <path d="M116 85c-6 1-11 4-14 9"/>
+    <path d="M120 94c-8 1-14 5-18 11"/>
+    <path d="M122 104c-7 1-12 4-16 9"/>
+  </g>
+</svg>

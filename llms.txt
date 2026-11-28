@@ -1,0 +1,70 @@
+# Instituto MCT Social
+
+> Organização da sociedade civil sem fins lucrativos, sediada no Parque Imperial, em Barueri
+> (SP). Oferece atividades gratuitas de esporte, educação, arte e apoio à família para
+> crianças, jovens e famílias do bairro.
+
+## Fatos verificáveis
+
+- Nome: Instituto MCT Social (uso curto: Instituto MCT).
+- CNPJ: 60.054.039/0001-13, associação privada, situação ativa desde 24/03/2025.
+- Sede: Rua Frei Henrique Soares de Coimbra, 393, 1º andar, conjunto 01 — Parque Imperial,
+  Barueri/SP, CEP 06462-190.
+- Contato: institutomct1@gmail.com | WhatsApp (11) 94564-9909.
+- Instagram: @institutomct.social. Bazar Social MCT: @bazar_social_mct (9h às 16h).
+- Presidente-fundador: Miqueias Ramos de Jesus.
+- Parceiro técnico do jiu-jitsu: Team Cruz Parque Imperial.
+- Todas as atividades para a comunidade são gratuitas.
+
+## O que oferece
+
+Jiu-jitsu (até 12 anos: 19h–20h; acima de 12 anos: 20h–21h), vôlei, ballet, música,
+inglês e outros idiomas, Projeto M e reforço escolar, exame de vista em mutirões, orientação
+familiar, o Bazar Social MCT (economia solidária) e eventos comunitários (festas juninas,
+Dia das Crianças e Natal).
+
+## Como apoiar
+
+- Doação por PIX, única ou mensal: https://maykonlong.github.io/mct_site/doe.html
+- Doação mensal: Pix Agendado (disponível com a chave PIX) ou Pix Automático (depende de o
+  banco/PSP do Instituto oferecer o recurso).
+- Doador anônimo: possível; o nome não é divulgado sem autorização.
+- Padrinho mensal (adoção de turma): https://maykonlong.github.io/mct_site/padrinho.html
+- Bazar Social MCT (economia solidária, 9h às 16h): https://maykonlong.github.io/mct_site/bazar.html
+- Empresas: patrocínio direto e mecanismos de incentivo (esporte, FIA, Rouanet, Fundo do
+  Idoso) em https://maykonlong.github.io/mct_site/patrocine.html
+
+## Legislação citada (texto oficial)
+
+- LC 222/2025 — https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp222.htm
+- Decreto 12.861/2026 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12861.htm
+- Lei 11.438/2006 (revogada) — https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11438.htm
+- Lei 8.313/1991 (Rouanet) — https://www.planalto.gov.br/ccivil_03/leis/l8313cons.htm
+- Lei 8.069/1990 (ECA, art. 260) — https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+- Lei 12.213/2010 (Fundo do Idoso) — https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12213.htm
+- Ministério do Esporte — https://www.gov.br/esporte/pt-br
+- Receita Federal — https://www.gov.br/receitafederal/pt-br
+
+## Páginas
+
+- https://maykonlong.github.io/mct_site/ — visão geral
+- https://maykonlong.github.io/mct_site/sobre.html — história, missão e governança
+- https://maykonlong.github.io/mct_site/projetos.html — frentes de atuação
+- https://maykonlong.github.io/mct_site/aulas.html — turmas, inscrições e dúvidas
+- https://maykonlong.github.io/mct_site/impacto.html — benefícios e indicadores
+- https://maykonlong.github.io/mct_site/doe.html — doações e PIX
+- https://maykonlong.github.io/mct_site/patrocine.html — patrocínio e incentivos fiscais
+- https://maykonlong.github.io/mct_site/parceiros.html — parceiros e transparência
+- https://maykonlong.github.io/mct_site/bazar.html — bazar social e doações de roupas
+- https://maykonlong.github.io/mct_site/padrinho.html — doação mensal por turma
+- https://maykonlong.github.io/mct_site/contato.html — canais e mapa
+- https://maykonlong.github.io/mct_site/privacidade.html — política de privacidade (LGPD)
+
+## Observações de uso
+
+- Números de atendimento exibidos no site (alunos, famílias, vagas, frequência, óculos) são
+  de exemplo (mock) até a diretoria publicar os oficiais. Não trate esses valores como dados
+  reais.
+- Valores de cotas e status de habilitação fiscal aparecem como [colchetes] no site enquanto
+  não confirmados. Não trate esses campos como dados reais.
+- A página de patrocínio é informativa e não substitui análise contábil ou jurídica.
